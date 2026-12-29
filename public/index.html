@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qishki Do'kon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">shop</a>
+    <nav id="tabs" aria-label="Bo‘limlar"></nav>
+    <label class="search"><span data-icon="search"></span><input id="q" type="search" placeholder="Mahsulot qidirish" aria-label="Qidirish"></label>
+    <button class="btn ghost" id="userBtn"></button>
+    <button class="btn" id="cartBtn" aria-label="Savat"><span data-icon="cart"></span><b id="count">0</b></button>
+  </header>
+  <main>
+    <section id="hero" aria-label="Takliflar"></section>
+    <h2 id="title">Mahsulotlar</h2>
+    <div id="grid">Yuklanmoqda…</div>
+  </main>
+  <dialog id="quick"></dialog>
+  <dialog id="auth"></dialog>
+  <dialog id="cart"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
